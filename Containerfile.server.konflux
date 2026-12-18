@@ -25,7 +25,7 @@ RUN CGO_ENABLED=1 GOOS=${TARGETOS} GOARCH=${TARGETARCH} GOFLAGS=-mod=mod \
     GOEXPERIMENT=strictfipsruntime \
     go build -tags strictfipsruntime -a -o model-serving-api ./server/
 
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.8@sha256:eb807555968d40a35c815329eec6ef52b56a8bb3e6f06c25f7440ead905f8c74
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9@sha256:0b6361b44b6bd1f700c0d901eac64b3d3de01cd75c3394028745c65efb351685
 
 ARG USER=1000
 
